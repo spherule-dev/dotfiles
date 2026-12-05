@@ -1,0 +1,4 @@
+*.bak
+*.tmp
+*~
+config/waybar/config.local.jsonc
