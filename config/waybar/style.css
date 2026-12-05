@@ -1,26 +1,58 @@
 * {
   border-radius: 0px;
   font-family: "Terminus", "DejaVu Sans Mono", monospace;
-  font-size: 12px;
+  font-size: 13px;
+  font-weight: bold;
 }
 
 window#waybar {
-  background-color: #181a1f;
-  color: #d8dee9;
-  border-bottom: 1px solid #4c566a;
+  background-color: #f4c2d7;
+  color: #2b0918;
+  border-top: 2px solid #fff7fb;
+  border-bottom: 2px solid #7a3b58;
 }
 
-#custom-host,
+#custom-start {
+  background-color: #f4c2d7;
+  color: #2b0918;
+  margin: 3px 4px;
+  padding: 0 10px;
+  border-top: 2px solid #fff7fb;
+  border-left: 2px solid #fff7fb;
+  border-right: 2px solid #7a3b58;
+  border-bottom: 2px solid #7a3b58;
+}
+
+#custom-start:hover {
+  background-color: #c71585;
+  color: #ffffff;
+}
+
+/* Sunken blush status wells */
 #cpu,
 #memory,
-#clock,
+#load,
 #network,
 #pulseaudio,
+#battery,
 #tray {
-  padding: 0 10px;
-  border-right: 1px solid #2e3440;
+  background-color: #e8a8c4;
+  color: #2b0918;
+  margin: 3px 2px;
+  padding: 0 8px;
+  border-top: 2px solid #7a3b58;
+  border-left: 2px solid #7a3b58;
+  border-right: 2px solid #fff7fb;
+  border-bottom: 2px solid #fff7fb;
 }
 
 #clock {
-  color: #88c0d0;
+  background-color: #c71585;
+  color: #ffffff;
+  margin: 3px 2px;
+  padding: 0 8px;
+  border-top: 2px solid #7a3b58;
+  border-left: 2px solid #7a3b58;
+  border-right: 2px solid #fff7fb;
+  border-bottom: 2px solid #fff7fb;
 }

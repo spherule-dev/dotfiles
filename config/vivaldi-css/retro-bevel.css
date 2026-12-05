@@ -1,0 +1,38 @@
+#browser,
+#browser * {
+  border-radius: 0px !important;
+  font-family: "Terminus", "DejaVu Sans Mono", monospace !important;
+}
+
+#header,
+.mainbar,
+.bookmark-bar,
+#footer {
+  background-color: #f4c2d7 !important;
+  border-top: 2px solid #fff7fb !important;
+  border-bottom: 2px solid #7a3b58 !important;
+}
+
+.UrlBar-AddressField,
+.SearchField {
+  background-color: #ffffff !important;
+  color: #2b0918 !important;
+  border-top: 2px solid #7a3b58 !important;
+  border-left: 2px solid #7a3b58 !important;
+  border-right: 2px solid #fff7fb !important;
+  border-bottom: 2px solid #fff7fb !important;
+}
+
+.tab {
+  background-color: #f4c2d7 !important;
+  color: #2b0918 !important;
+  border-top: 2px solid #fff7fb !important;
+  border-left: 2px solid #fff7fb !important;
+  border-right: 2px solid #7a3b58 !important;
+  border-bottom: 2px solid #7a3b58 !important;
+}
+
+.tab.active {
+  background-color: #c71585 !important;
+  color: #ffffff !important;
+}

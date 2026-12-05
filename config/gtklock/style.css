@@ -1,0 +1,82 @@
+* {
+  border-radius: 0px;
+  font-family: "Terminus", "DejaVu Sans Mono", monospace;
+  font-size: 13px;
+  font-weight: bold;
+  box-shadow: none;
+}
+
+window {
+  background-color: #d87093;
+}
+
+#window-box {
+  background-color: #f4c2d7;
+  color: #2b0918;
+  padding: 18px 24px;
+  border-top: 3px solid #fff7fb;
+  border-left: 3px solid #fff7fb;
+  border-right: 3px solid #7a3b58;
+  border-bottom: 3px solid #7a3b58;
+}
+
+#clock-label {
+  background-color: #c71585;
+  color: #ffffff;
+  padding: 6px 14px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  border-top: 2px solid #7a3b58;
+  border-left: 2px solid #7a3b58;
+  border-right: 2px solid #fff7fb;
+  border-bottom: 2px solid #fff7fb;
+}
+
+#date-label {
+  color: #2b0918;
+  margin-bottom: 10px;
+}
+
+entry {
+  background-color: #ffffff;
+  color: #2b0918;
+  caret-color: #2b0918;
+  padding: 6px 8px;
+  margin: 6px 0;
+  min-width: 240px;
+  border-top: 2px solid #7a3b58;
+  border-left: 2px solid #7a3b58;
+  border-right: 2px solid #fff7fb;
+  border-bottom: 2px solid #fff7fb;
+}
+
+entry image {
+  min-width: 0px;
+  min-height: 0px;
+  padding: 0px;
+  margin: 0px;
+  opacity: 0;
+  -gtk-icon-source: none;
+}
+
+button {
+  background-color: #f4c2d7;
+  color: #2b0918;
+  padding: 6px 16px;
+  margin-top: 8px;
+  border-top: 2px solid #fff7fb;
+  border-left: 2px solid #fff7fb;
+  border-right: 2px solid #7a3b58;
+  border-bottom: 2px solid #7a3b58;
+}
+
+button:hover,
+button:focus {
+  background-color: #c71585;
+  color: #ffffff;
+}
+
+#error-label {
+  color: #8b0038;
+  margin-top: 6px;
+}

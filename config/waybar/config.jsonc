@@ -1,37 +1,46 @@
 {
   "layer": "top",
   "position": "top",
-  "height": 24,
-  "modules-left": ["custom/host", "cpu", "memory"],
+  "height": 28,
+  "modules-left": ["custom/start", "cpu", "memory", "load"],
   "modules-center": ["clock"],
-  "modules-right": ["network", "pulseaudio", "tray"],
-  "custom/host": {
-    "format": "[MASAMUNE]",
+  "modules-right": ["network", "pulseaudio", "battery", "tray"],
+  "custom/start": {
+    "format": "■ MASAMUNE",
+    "on-click": "fuzzel",
     "tooltip": false
   },
   "cpu": {
-    "format": "CPU {usage}%",
-    "interval": 3
+    "format": "CPU {usage:02d}%",
+    "interval": 2
   },
   "memory": {
-    "format": "MEM {percentage}%",
-    "interval": 5
+    "format": "MEM {used:0.1f}G",
+    "interval": 3
+  },
+  "load": {
+    "format": "LOAD {load1}"
   },
   "clock": {
-    "format": "{:%Y-%m-%d %H:%M}"
+    "format": "{:%a %Y-%m-%d  %H:%M:%S}",
+    "interval": 1
   },
   "network": {
     "format-wifi": "NET {signalStrength}%",
     "format-ethernet": "NET ETH",
-    "format-disconnected": "NET OFF"
+    "format-disconnected": "NET DOWN"
   },
   "pulseaudio": {
-    "format": "VOL {volume}%",
+    "format": "VOL {volume:02d}%",
     "format-muted": "VOL MUTE",
     "on-click": "pavucontrol"
   },
+  "battery": {
+    "format": "BAT {capacity}%",
+    "format-charging": "CHG {capacity}%"
+  },
   "tray": {
     "icon-size": 14,
-    "spacing": 8
+    "spacing": 6
   }
 }

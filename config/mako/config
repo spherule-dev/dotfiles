@@ -1,0 +1,16 @@
+font=Terminus 12
+background-color=#f4c2d7
+text-color=#2b0918
+border-color=#c71585
+border-size=3
+border-radius=0
+padding=10
+margin=12
+default-timeout=5000
+icons=0
+
+[urgency=high]
+background-color=#f4c2d7
+text-color=#8b0038
+border-color=#8b0038
+default-timeout=0
