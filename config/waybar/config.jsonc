@@ -2,13 +2,18 @@
   "layer": "top",
   "position": "top",
   "height": 28,
-  "modules-left": ["custom/start", "cpu", "memory", "load"],
+  "modules-left": ["custom/start", "niri/workspaces", "cpu", "memory", "load"],
   "modules-center": ["clock"],
   "modules-right": ["network", "pulseaudio", "battery", "tray"],
   "custom/start": {
     "format": "■ MASAMUNE",
     "on-click": "fuzzel",
     "tooltip": false
+  },
+  "niri/workspaces": {
+    "format": "{index}",
+    "disable-scroll": false,
+    "all-outputs": true
   },
   "cpu": {
     "format": "CPU {usage:02d}%",

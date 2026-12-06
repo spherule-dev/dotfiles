@@ -56,3 +56,36 @@ window#waybar {
   border-right: 2px solid #fff7fb;
   border-bottom: 2px solid #fff7fb;
 }
+
+#workspaces {
+  margin: 3px 4px;
+}
+
+#workspaces button {
+  background-color: #f4c2d7;
+  color: #2b0918;
+  padding: 0 8px;
+  margin-right: 2px;
+  border-top: 2px solid #fff7fb;
+  border-left: 2px solid #fff7fb;
+  border-right: 2px solid #7a3b58;
+  border-bottom: 2px solid #7a3b58;
+}
+
+#workspaces button:hover {
+  background-color: #e8a8c4;
+}
+
+#workspaces button.active {
+  background-color: #c71585;
+  color: #ffffff;
+  border-top: 2px solid #7a3b58;
+  border-left: 2px solid #7a3b58;
+  border-right: 2px solid #fff7fb;
+  border-bottom: 2px solid #fff7fb;
+}
+
+#workspaces button.urgent {
+  background-color: #8b0038;
+  color: #ffffff;
+}

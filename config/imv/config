@@ -1,0 +1,7 @@
+[options]
+background = 1e0a14
+overlay_font = monospace:11
+overlay_text_color = fce4ec
+overlay_background_color = c71585
+overlay_background_alpha = ff
+overlay_position_bottom = true

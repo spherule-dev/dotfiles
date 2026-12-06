@@ -1,0 +1,25 @@
+add_newline = false
+format = "[\\[](bold #7a3b58)$username$hostname[\\]](bold #7a3b58) [\\[](bold #7a3b58)$directory[\\]](bold #7a3b58)$git_branch$character"
+
+[username]
+show_always = true
+style_user = "bold #ff69b4"
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "bold #ff69b4"
+format = "[@$hostname]($style)"
+
+[directory]
+style = "bold #f4c2d7"
+format = "[$path]($style)"
+truncation_length = 3
+
+[git_branch]
+style = "bold #c71585"
+format = " [\\[](bold #7a3b58)[$branch]($style)[\\]](bold #7a3b58)"
+
+[character]
+success_symbol = " [>](bold #ff69b4) "
+error_symbol = " [!](bold #ff1493) "

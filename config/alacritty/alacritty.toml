@@ -1,0 +1,46 @@
+[window]
+decorations = "None"
+padding = { x = 10, y = 10 }
+dynamic_padding = false
+opacity = 0.92
+
+[font]
+normal = { family = "DejaVuSansM Nerd Font Mono", style = "Regular" }
+bold = { family = "DejaVuSansM Nerd Font Mono", style = "Bold" }
+italic = { family = "DejaVuSansM Nerd Font Mono", style = "Italic" }
+size = 11.5
+
+[cursor]
+style = { shape = "Block", blinking = "Never" }
+
+[colors.primary]
+background = "#1e0a14"
+foreground = "#fce4ec"
+
+[colors.cursor]
+text = "#1e0a14"
+cursor = "#ff69b4"
+
+[colors.selection]
+text = "#ffffff"
+background = "#c71585"
+
+[colors.normal]
+black = "#2b0918"
+red = "#ff4d94"
+green = "#a8e6cf"
+yellow = "#ffd3b6"
+blue = "#d4a5ff"
+magenta = "#ff69b4"
+cyan = "#9be7ff"
+white = "#f4c2d7"
+
+[colors.bright]
+black = "#7a3b58"
+red = "#ff80b3"
+green = "#c8f7dc"
+yellow = "#ffe5cc"
+blue = "#e5ccff"
+magenta = "#ff99cc"
+cyan = "#ccf2ff"
+white = "#ffffff"

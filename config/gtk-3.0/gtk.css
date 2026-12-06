@@ -1,0 +1,46 @@
+* {
+  border-radius: 0px;
+  font-family: "Terminus", "DejaVu Sans Mono", monospace;
+  box-shadow: none;
+}
+
+window,
+dialog,
+.background {
+  background-color: #f4c2d7;
+  color: #2b0918;
+}
+
+headerbar,
+.titlebar {
+  background-color: #c71585;
+  color: #ffffff;
+  border-bottom: 2px solid #7a3b58;
+}
+
+button {
+  background-color: #f4c2d7;
+  color: #2b0918;
+  border-top: 2px solid #fff7fb;
+  border-left: 2px solid #fff7fb;
+  border-right: 2px solid #7a3b58;
+  border-bottom: 2px solid #7a3b58;
+}
+
+button:hover,
+row:selected,
+modelbutton:hover {
+  background-color: #c71585;
+  color: #ffffff;
+}
+
+entry,
+treeview.view,
+scrolledwindow {
+  background-color: #ffffff;
+  color: #2b0918;
+  border-top: 2px solid #7a3b58;
+  border-left: 2px solid #7a3b58;
+  border-right: 2px solid #fff7fb;
+  border-bottom: 2px solid #fff7fb;
+}

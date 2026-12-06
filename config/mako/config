@@ -8,6 +8,7 @@ padding=10
 margin=12
 default-timeout=5000
 icons=0
+on-notify=exec pw-play /home/sphere/dotfiles/sounds/notify.wav
 
 [urgency=high]
 background-color=#f4c2d7
